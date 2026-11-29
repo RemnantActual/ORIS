@@ -3,7 +3,7 @@
 Tactical-HUD videos of real places: terrain scans, landmark lock-ons, a dive into the satellite close-up, sound, and the ⊙ℝ⥍§ outro. One place or a route of several.
 
 ## Use it
-**iPhone / browser:** open https://remnantactual.github.io/PROJECT-ORIS/ in Safari, then Share → Add to Home Screen.
+**iPhone / browser:** open https://remnantactual.github.io/ORIS/ in Safari, then Share → Add to Home Screen.
 **Windows:** run `ORIS.exe` (from Releases).
 
 1. Pick a spot. **+ Add stop** for a route.
